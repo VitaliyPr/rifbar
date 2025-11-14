@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>HomePage</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<!-- <style>body{opacity: 0;}</style> -->
+	<link rel="stylesheet" href="css/style.min.css?_v=20251114140730">
+	<link rel="shortcut icon" href="favicon.ico">
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<script>
+		const totalFontSize = function() {
+			const pageWidth = window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+
+			if (pageWidth > 1440) {
+				document.documentElement.style.fontSize = "12px";
+			} else if (pageWidth > 992) {
+				let value = ((pageWidth * 10) / 1440).toFixed(2);
+				document.documentElement.style.fontSize = value + "px";
+			} else {
+				document.documentElement.style.fontSize = "10px";
+			}
+		};
+
+		totalFontSize();
+
+		window.addEventListener("resize", totalFontSize);
+	</script>
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header" data-scroll>
+			<div class="header__top">
+				<div class="header__container">
+					<div class="header-top__contact">
+						<a href="#" class="btn btn--bg header-top__callback">Call me back</a>
+						<div class="header-top__socials socials">
+							<a href="tel:0548183555" class="socials__item">
+								<div class="socials-item__icon">
+									<svg class="ibg">
+										<use xlink:href="img/icons/icons.svg#icon-phone"></use>
+									</svg>
+								</div>
+								<span class="socials-item__text">054-818-3555</span>
+							</a>
+							<a href="mailto:service@10pri.biz" class="socials__item">
+								<div class="socials-item__icon">
+									<svg class="ibg">
+										<use xlink:href="img/icons/icons.svg#icon-messege"></use>
+									</svg>
+								</div>
+								<span class="socials-item__text">service@10pri.biz</span>
+							</a>
+							<a href="#" class="socials__item">
+								<div class="socials-item__icon">
+									<svg class="ibg">
+										<use xlink:href="img/icons/icons.svg#icon-whatsapp"></use>
+									</svg>
+								</div>
+								<span class="socials-item__text">WhatsApp</span>
+							</a>
+							<a href="#" class="socials__item">
+								<div class="socials-item__icon">
+									<svg class="ibg">
+										<use xlink:href="img/icons/icons.svg#icon-pin"></use>
+									</svg>
+								</div>
+								<span class="socials-item__text">Delivery cost by region</span>
+							</a>
+						</div>
+					</div>
+					<div class="header__lang lang__switch">
+						<div class="lang__option active" data-lang="UA">UA</div>
+						<div class="lang__option" data-lang="ENG">ENG</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header__wrap">
+				<div class="header__container">
+					<a href="/" class="header__logo">
+						<img src="img/logo.svg" alt="image" loading="lazy" class="ibg" />
+					</a>
+					<div class="header__content">
+						<div class="header__menu menu">
+							<button type="button" class="menu__icon icon-menu"><span></span></button>
+							<nav class="menu__body">
+								<ul class="menu__list">
+									<li class="menu__item menu__item--has-sub">
+										<a href="#" class="menu__link">Catalog</a>
+										<button class="submenu-toggle" aria-label="Toggle submenu">
+											<svg class="ibg">
+												<use xlink:href="img/icons/icons.svg#icon-arrow"></use>
+											</svg>
+										</button>
+										<ul class="submenu">
+											<li><a href="#">Category 1</a></li>
+											<li><a href="#">Category 2</a></li>
+											<li><a href="#">Category 3</a></li>
+										</ul>
+									</li>
+									<li class="menu__item"><a href="#" class="menu__link">Promotions</a></li>
+									<li class="menu__item"><a href="#" class="menu__link">About Us</a></li>
+									<li class="menu__item"><a href="#" class="menu__link">Blog</a></li>
+								</ul>
+							</nav>
+						</div>
+						<div class="header__search search">
+							<button class="search__btn" id="searchToggle">
+								<svg>
+									<use xlink:href="img/icons/icons.svg#icon-search"></use>
+								</svg>
+							</button>
+							<input type="text" class="search__input" placeholder="Пошук..." />
+							<button class="search__close">×</button>
+						</div>
+						<div class="header__cart">
+							<span class="header-cart__currency">$</span>
+							<p class="header-cart__price">55 414</p>
+							<div class="header-cart__icon">
+								<svg class="ibg">
+									<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+								</svg>
+							</div>
+							<div class="header-cart__mini">
+								<div class="header-cart__mini-text">
+									55
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main class="page">
+			<section class="hero">
+				<div class="hero__container">
+					<div class="hero__wrap">
+						<h1 class="hero__title">The sweetest gift, the most exciting thank you</h1>
+						<a href="#" class="btn btn--wave hero__btn">
+							<span>Find best Gift</span>
+							<div class="btn__wave">
+								<img src="img/btn-wave.svg" alt="image" loading="lazy" class="ibg" />
+							</div>
+						</a>
+					</div>
+					<div class="hero__benefits benefits">
+						<div class="benefits__wrap">
+							<div class="benefits__item benefits-item">
+								<div class="benefits-item__icon">
+									<img src="img/banefits/icon-benefits-1.svg" alt="image" loading="lazy" class="ibg" />
+								</div>
+								<h4 class="benefits-item__title">Premium fruit</h4>
+							</div>
+							<div class="benefits__item benefits-item">
+								<div class="benefits-item__icon">
+									<img src="img/banefits/icon-benefits-2.svg" alt="image" loading="lazy" class="ibg" />
+								</div>
+								<h4 class="benefits-item__title">Strict review</h4>
+							</div>
+							<div class="benefits__item benefits-item">
+								<div class="benefits-item__icon">
+									<img src="img/banefits/icon-benefits-3.svg" alt="image" loading="lazy" class="ibg" />
+								</div>
+								<h4 class="benefits-item__title">Best Service</h4>
+							</div>
+							<div class="benefits__item benefits-item">
+								<div class="benefits-item__icon">
+									<img src="img/banefits/icon-benefits-4.svg" alt="image" loading="lazy" class="ibg" />
+								</div>
+								<h4 class="benefits-item__title">Made with love</h4>
+							</div>
+						</div>
+					</div>
+					<div class="hero__fruits1 scene">
+						<div id="scene1">
+							<img src="img/fruits/fruit-1.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+					<div class="hero__fruits2 scene">
+						<div id="scene2">
+							<img src="img/fruits/fruit-2.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+					<div class="hero__fruits3 scene">
+						<div id="scene3">
+							<img src="img/fruits/fruit-3.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+					<div class="hero__fruits4 scene">
+						<div id="scene4">
+							<img src="img/fruits/fruit-4.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+				</div>
+				<div class="hero__bg">
+					<img src="img/bg.svg" alt="image" loading="lazy" class="ibg" />
+					<div class="hero__basket">
+						<img src="img/basket.webp" alt="image" loading="lazy" class="ibg" />
+					</div>
+				</div>
+			</section>
+
+			<section class="section">
+				<div class="section__container section__container--padding">
+					<div class="section__head">
+						<h2 class="section__head-title">We recommend</h2>
+					</div>
+					<div class="recomended">
+						<div class="recomended__wrap">
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--trays">Fruit trays</div>
+									<div class="product-item__picture">
+										<img src="img/product/1.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Phuket Fruit Tray</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 229.00</div>
+											<div class="product-item__price-item"><span>$</span> 340.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--baskets">Fruit baskets</div>
+									<div class="product-item__picture">
+										<img src="img/product/2.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">MLXL Basket "Seychelles"</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 269.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--trays">Fruit trays</div>
+									<div class="product-item__picture">
+										<img src="img/product/3.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Every day a holiday of love</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 238.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--sushi">Fruit sushi</div>
+									<div class="product-item__picture">
+										<img src="img/product/4.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Sushi Fruit Delicacy Heaven</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 170.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--sushi">Fruit sushi</div>
+									<div class="product-item__picture">
+										<img src="img/product/5.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Fruit delicacy sushi</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 69.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--trays">Fruit trays</div>
+									<div class="product-item__picture">
+										<img src="img/product/6.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Classic tray "Tenerife"</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 395.00</div>
+											<div class="product-item__price-item"><span>$</span> 189.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--basket">Fruit basket</div>
+									<div class="product-item__picture">
+										<img src="img/product/7.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Zanzibar-on box -XL</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 419.00</div>
+											<div class="product-item__price-item"><span>$</span> 288.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+							<div class="product-item">
+								<div class="product-item__head">
+									<div class="product-item__label label label--trays">Fruit trays</div>
+									<div class="product-item__picture">
+										<img src="img/product/8.webp" alt="image" loading="lazy" class="ibg" />
+									</div>
+								</div>
+								<div class="product-item__body">
+									<div class="product-item__content">
+										<h5 class="product-item__title">Kopenhagen fruit tray</h5>
+										<div class="product-item__price">
+											<div class="product-item__price-item"><span>$</span> 249.00</div>
+										</div>
+									</div>
+									<div class="product-item__buttons">
+										<button type="button" class="btn btn--bg product-item__btn">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-cart"></use>
+											</svg>
+											<span>Buy</span>
+										</button>
+										<button type="button" class="btn--inv product-item__inv">
+											<svg>
+												<use xlink:href="img/icons/icons.svg#icon-more-info"></use>
+											</svg>
+											<span>More info</span>
+										</button>
+									</div>
+								</div>
+							</div>
+						</div>
+						<a href="#" class="btn btn--lite recomended__btn">
+							<svg>
+								<use xlink:href="img/icons/icons.svg#icon-list"></use>
+							</svg>
+							<span>More sweet Gifts</span>
+						</a>
+					</div>
+					<div class="section__fruits1 scene">
+						<div id="scene5">
+							<img src="img/fruits/fruit-5.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+					<div class="section__fruits2 scene">
+						<div id="scene6">
+							<img src="img/fruits/fruit-6.svg" data-depth="0.6" alt="image" loading="lazy" class="ibg" />
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+		<footer class="footer">
+			<div class="footer__fruits">
+				<img src="img/fruits-bottom.svg" alt="image" loading="lazy" class="ibg">
+			</div>
+			<div class="footer__mask">
+				<img src="img/mask-bottom.svg" alt="image" loading="lazy" class="ibg">
+			</div>
+		</footer>
+	</div>
+	<script src="js/app.min.js?_v=20251114140730"></script>
+</body>
+
+</html>
